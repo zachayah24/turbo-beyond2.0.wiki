@@ -1,0 +1,2 @@
+Welcome to the turbo-beyond2.0 wiki!
+Its time to reenergize algorithims. Make a exploration platform that transform a dreame make believe into digital output reality. The keys inventory I would like to create a video game that allows the users to have fun and also help increase upgrades for the next version. (1-n)=1>n-2÷1=1//http:turbo-beyond2.0
